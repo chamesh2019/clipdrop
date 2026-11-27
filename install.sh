@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="${CLIPDROP_REPO:-https://github.com/chames/clipdrop.git}"
+REPO_URL="${CLIPDROP_REPO:-https://github.com/chamesh2019/clipdrop.git}"
 QS_CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/quickshell"
 TARGET_DIR="$QS_CONFIG_DIR/clipdrop"
 
