@@ -18,7 +18,7 @@ A standalone **Quickshell (`qs`)** right-edge slide-in clipboard and drag-and-dr
 ## One-Line Install
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/<your-user>/clipdrop/main/install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/chames2019/clipdrop/main/install.sh)"
 ```
 
 Or from a local clone:
